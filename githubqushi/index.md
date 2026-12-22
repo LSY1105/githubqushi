@@ -23,7 +23,7 @@
 
 | 日期 | 数量 | 降级 | 摘要 |
 |---|---|---|---|
-| 2026-12-22 | 74 | true | [2026-W52](githubqushi/weekly/2026/2026-W52.md) |
+| 2026-12-22 | 74 | false | [2026-W52](githubqushi/weekly/2026/2026-W52.md) |
 | 2026-12-14 | 79 | false | [2026-W51](githubqushi/weekly/2026/2026-W51.md) |
 | 2026-12-09 | 63 | false | [2026-W50](githubqushi/weekly/2026/2026-W50.md) |
 | 2026-12-04 | 59 | false | [2026-W49](githubqushi/weekly/2026/2026-W49.md) |
